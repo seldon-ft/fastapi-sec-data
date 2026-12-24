@@ -7,7 +7,9 @@ authors = [
     { name = "flohms18", email = "trouilletflorent@outlook.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+]
 
 [project.scripts]
 fastapi-sec-data = "fastapi_sec_data:main"
