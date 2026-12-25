@@ -11,7 +11,7 @@ app.mount('/static', StaticFiles(directory="static"), name='static')
 @app.get('/', response_class=HTMLResponse)
 async def index(request : Request):
     return templates.TemplateResponse(
-        request=request, name='base.html'
+        request=request, name='index.html'
     )
 
 
